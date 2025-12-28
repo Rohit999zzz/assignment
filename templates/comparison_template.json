@@ -1,0 +1,34 @@
+{
+  "template_id": "comparison_template_v1",
+  "template_name": "Comparison Page Template",
+  "version": "1.0",
+  "sections": [
+    "comparison_header",
+    "product_a_profile",
+    "product_b_profile",
+    "comparison_table",
+    "recommendation"
+  ],
+  "required_blocks": [
+    "product_profile_block",
+    "comparison_matrix_block",
+    "recommendation_block"
+  ],
+  "optional_blocks": [
+    "detailed_specs_block",
+    "user_reviews_comparison_block"
+  ],
+  "validation_rules": [
+    "both_products_required",
+    "comparison_matrix_required",
+    "recommendation_required"
+  ],
+  "output_schema": {
+    "page_type": "comparison",
+    "products": "object",
+    "comparison_matrix": "object",
+    "recommendation": "object",
+    "metadata": "object"
+  }
+}
+

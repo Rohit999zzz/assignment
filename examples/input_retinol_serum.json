@@ -1,0 +1,52 @@
+{
+  "product_id": "nightglow-retinol-serum",
+  "name": "NightGlow Retinol Serum",
+  "concentration": "0.5%",
+  "skin_types": ["normal", "dry", "mature"],
+  "ingredients": [
+    {
+      "name": "Retinol",
+      "purpose": "Anti-aging and cell turnover",
+      "concentration": "0.5%"
+    },
+    {
+      "name": "Peptides",
+      "purpose": "Skin repair and firming",
+      "concentration": "3%"
+    },
+    {
+      "name": "Ceramides",
+      "purpose": "Barrier repair and moisture retention",
+      "concentration": "2%"
+    }
+  ],
+  "benefits": [
+    "Reduces fine lines and wrinkles",
+    "Improves skin texture",
+    "Boosts collagen production",
+    "Enhances skin elasticity",
+    "Minimizes pores"
+  ],
+  "usage_instructions": {
+    "frequency": "2-3 times per week",
+    "time_of_day": "Evening",
+    "quantity": "Pea-sized amount",
+    "additional_notes": [
+      "Start with once per week and gradually increase",
+      "Apply to clean, dry skin",
+      "Follow with moisturizer",
+      "Always use sunscreen during the day"
+    ]
+  },
+  "side_effects": [
+    "Initial dryness and peeling",
+    "Mild redness on sensitive skin",
+    "Increased sun sensitivity"
+  ],
+  "price": {
+    "amount": 899,
+    "currency": "INR",
+    "unit": "per bottle"
+  }
+}
+

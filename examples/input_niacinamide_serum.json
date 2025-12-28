@@ -1,0 +1,50 @@
+{
+  "product_id": "pore-refine-niacinamide-serum",
+  "name": "PoreRefine Niacinamide Serum",
+  "concentration": "10%",
+  "skin_types": ["oily", "combination", "acne-prone"],
+  "ingredients": [
+    {
+      "name": "Niacinamide",
+      "purpose": "Pore refinement and oil control",
+      "concentration": "10%"
+    },
+    {
+      "name": "Zinc PCA",
+      "purpose": "Oil regulation and anti-inflammatory",
+      "concentration": "1%"
+    },
+    {
+      "name": "Allantoin",
+      "purpose": "Soothing and healing",
+      "concentration": "0.5%"
+    }
+  ],
+  "benefits": [
+    "Minimizes pore appearance",
+    "Controls excess oil production",
+    "Reduces acne and blemishes",
+    "Calms inflammation",
+    "Improves skin barrier function"
+  ],
+  "usage_instructions": {
+    "frequency": "Once or twice daily",
+    "time_of_day": "Morning and/or Evening",
+    "quantity": "3-4 drops",
+    "additional_notes": [
+      "Apply to clean skin",
+      "Can be used with other serums",
+      "Suitable for daily use"
+    ]
+  },
+  "side_effects": [
+    "Mild tingling on first use",
+    "Rare: slight dryness if overused"
+  ],
+  "price": {
+    "amount": 599,
+    "currency": "INR",
+    "unit": "per bottle"
+  }
+}
+

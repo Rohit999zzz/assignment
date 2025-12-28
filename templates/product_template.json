@@ -1,0 +1,36 @@
+{
+  "template_id": "product_template_v1",
+  "template_name": "Product Page Template",
+  "version": "1.0",
+  "sections": [
+    "hero",
+    "overview",
+    "key_features",
+    "usage_guide",
+    "safety_info",
+    "pricing"
+  ],
+  "required_blocks": [
+    "product_summary_block",
+    "ingredients_block",
+    "benefits_block",
+    "usage_block"
+  ],
+  "optional_blocks": [
+    "price_block",
+    "reviews_block",
+    "related_products_block"
+  ],
+  "validation_rules": [
+    "product_name_required",
+    "at_least_one_ingredient",
+    "usage_instructions_recommended"
+  ],
+  "output_schema": {
+    "page_type": "product",
+    "product": "object",
+    "sections": "object",
+    "metadata": "object"
+  }
+}
+

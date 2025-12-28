@@ -1,0 +1,33 @@
+{
+  "template_id": "faq_template_v1",
+  "template_name": "FAQ Page Template",
+  "version": "1.0",
+  "sections": [
+    "header",
+    "questions",
+    "footer"
+  ],
+  "required_blocks": [
+    "title_block",
+    "qa_block",
+    "disclaimer_block"
+  ],
+  "optional_blocks": [
+    "related_questions_block",
+    "category_filter_block"
+  ],
+  "validation_rules": [
+    "minimum_5_questions",
+    "each_question_must_have_answer",
+    "categories_must_be_valid"
+  ],
+  "output_schema": {
+    "page_type": "faq",
+    "product_reference": "string",
+    "generated_at": "datetime",
+    "version": "string",
+    "metadata": "object",
+    "questions": "array"
+  }
+}
+

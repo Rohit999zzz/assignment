@@ -1,0 +1,50 @@
+{
+  "product_id": "glowboost-vitamin-c-serum",
+  "name": "GlowBoost Vitamin C Serum",
+  "concentration": "10%",
+  "skin_types": ["oily", "combination", "normal"],
+  "ingredients": [
+    {
+      "name": "Vitamin C (Ascorbic Acid)",
+      "purpose": "Brightening and antioxidant protection",
+      "concentration": "10%"
+    },
+    {
+      "name": "Hyaluronic Acid",
+      "purpose": "Hydration and plumping",
+      "concentration": "2%"
+    },
+    {
+      "name": "Vitamin E",
+      "purpose": "Antioxidant and skin repair",
+      "concentration": "1%"
+    }
+  ],
+  "benefits": [
+    "Brightens skin tone",
+    "Reduces dark spots and hyperpigmentation",
+    "Provides antioxidant protection",
+    "Improves skin texture",
+    "Boosts collagen production"
+  ],
+  "usage_instructions": {
+    "frequency": "Once daily",
+    "time_of_day": "Morning",
+    "quantity": "2-3 drops",
+    "additional_notes": [
+      "Apply to clean, dry skin",
+      "Use before sunscreen",
+      "Avoid eye area"
+    ]
+  },
+  "side_effects": [
+    "Mild tingling on sensitive skin",
+    "Possible dryness if overused"
+  ],
+  "price": {
+    "amount": 29.99,
+    "currency": "USD",
+    "unit": "per bottle"
+  }
+}
+

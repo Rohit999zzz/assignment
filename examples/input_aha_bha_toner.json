@@ -1,0 +1,53 @@
+{
+  "product_id": "glow-exfoliate-aha-bha-toner",
+  "name": "GlowExfoliate AHA BHA Toner",
+  "concentration": "5% AHA, 2% BHA",
+  "skin_types": ["oily", "combination", "normal"],
+  "ingredients": [
+    {
+      "name": "Glycolic Acid (AHA)",
+      "purpose": "Exfoliation and texture improvement",
+      "concentration": "5%"
+    },
+    {
+      "name": "Salicylic Acid (BHA)",
+      "purpose": "Exfoliation and acne treatment",
+      "concentration": "2%"
+    },
+    {
+      "name": "Witch Hazel",
+      "purpose": "Pore tightening and astringent",
+      "concentration": "2%"
+    }
+  ],
+  "benefits": [
+    "Exfoliates dead skin cells",
+    "Unclogs pores",
+    "Reduces blackheads and whiteheads",
+    "Improves skin texture",
+    "Brightens complexion"
+  ],
+  "usage_instructions": {
+    "frequency": "2-3 times per week",
+    "time_of_day": "Evening",
+    "quantity": "Apply with cotton pad",
+    "additional_notes": [
+      "Start with once per week",
+      "Avoid eye area",
+      "Do not use with other exfoliants",
+      "Always use sunscreen the next day",
+      "Not recommended for sensitive skin"
+    ]
+  },
+  "side_effects": [
+    "Mild stinging on application",
+    "Possible dryness or peeling",
+    "Increased sun sensitivity"
+  ],
+  "price": {
+    "amount": 649,
+    "currency": "INR",
+    "unit": "per bottle"
+  }
+}
+

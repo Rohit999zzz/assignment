@@ -1,0 +1,48 @@
+{
+  "product_id": "hydra-boost-hyaluronic-serum",
+  "name": "HydraBoost Hyaluronic Acid Serum",
+  "concentration": "2%",
+  "skin_types": ["dry", "normal", "sensitive", "dehydrated"],
+  "ingredients": [
+    {
+      "name": "Hyaluronic Acid",
+      "purpose": "Hydration and plumping",
+      "concentration": "2%"
+    },
+    {
+      "name": "Glycerin",
+      "purpose": "Humectant and moisture retention",
+      "concentration": "5%"
+    },
+    {
+      "name": "Aloe Vera",
+      "purpose": "Soothing and calming",
+      "concentration": "3%"
+    }
+  ],
+  "benefits": [
+    "Intense hydration",
+    "Plumps and smooths skin",
+    "Reduces fine lines",
+    "Suitable for sensitive skin",
+    "Non-comedogenic"
+  ],
+  "usage_instructions": {
+    "frequency": "Once or twice daily",
+    "time_of_day": "Morning and/or Evening",
+    "quantity": "2-3 drops",
+    "additional_notes": [
+      "Apply to damp skin for best results",
+      "Can be used before or after other serums",
+      "Follow with moisturizer to lock in hydration",
+      "Safe for use around eye area"
+    ]
+  },
+  "side_effects": [],
+  "price": {
+    "amount": 499,
+    "currency": "INR",
+    "unit": "per bottle"
+  }
+}
+

@@ -1,0 +1,50 @@
+{
+  "product_id": "firm-lift-peptide-serum",
+  "name": "FirmLift Peptide Serum",
+  "concentration": "5% Peptides",
+  "skin_types": ["mature", "normal", "dry"],
+  "ingredients": [
+    {
+      "name": "Matrixyl 3000",
+      "purpose": "Anti-aging and wrinkle reduction",
+      "concentration": "3%"
+    },
+    {
+      "name": "Argireline",
+      "purpose": "Muscle relaxation and fine line reduction",
+      "concentration": "2%"
+    },
+    {
+      "name": "Copper Peptides",
+      "purpose": "Skin repair and collagen synthesis",
+      "concentration": "1%"
+    }
+  ],
+  "benefits": [
+    "Reduces appearance of wrinkles",
+    "Firms and lifts skin",
+    "Improves skin elasticity",
+    "Stimulates collagen production",
+    "Smooths fine lines"
+  ],
+  "usage_instructions": {
+    "frequency": "Once daily",
+    "time_of_day": "Evening",
+    "quantity": "3-4 drops",
+    "additional_notes": [
+      "Apply to clean skin",
+      "Can be used with retinol (alternate days)",
+      "Follow with moisturizer",
+      "Results visible after 4-6 weeks"
+    ]
+  },
+  "side_effects": [
+    "Rare: mild irritation on very sensitive skin"
+  ],
+  "price": {
+    "amount": 1199,
+    "currency": "INR",
+    "unit": "per bottle"
+  }
+}
+
